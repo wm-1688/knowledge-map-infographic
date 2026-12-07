@@ -1,0 +1,16 @@
+﻿# 本地配置（含密钥）
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 输出产物
+p*-prompt.txt
+p??.png
+00-总览.jpg
+
+# 系统
+.DS_Store
+Thumbs.db

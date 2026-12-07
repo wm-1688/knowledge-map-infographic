@@ -1,0 +1,31 @@
+{
+  "_最简写法": "下面这两行就够，其余字段从 provider 预设自动补全。",
+  "_示例": { "provider": "openai", "api_key": "sk-..." },
+
+  "provider": "openai",
+  "api_key": "sk-替换成你的密钥",
+
+  "_上面两项就够了。以下是可选覆盖项，留空则用预设值。": "",
+  "base_url": "",
+  "model": "",
+  "endpoint": "",
+  "size": "1024x1536",
+  "size_mode": "dimensions",
+
+  "_provider可选值": "openai / zhipu / dashscope / siliconflow / custom",
+  "_size_mode可选值": "dimensions(1024x1536) / aspect_ratio(2:3) / aspectRatio(2:3) / none",
+  "_quality可选值": "auto / low / medium / high（仅 OpenAI 系）",
+
+  "_完整写法示例": {
+    "provider": "custom",
+    "base_url": "https://your-api.example.com/v1",
+    "api_key": "sk-...",
+    "model": "your-image-model",
+    "endpoint": "/images/generations",
+    "size": "1024x1536",
+    "size_mode": "dimensions",
+    "quality": "high",
+    "timeout": 240,
+    "retries": 5
+  }
+}
